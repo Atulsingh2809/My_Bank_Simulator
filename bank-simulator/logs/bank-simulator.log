@@ -1,0 +1,96 @@
+[2025-08-21 19:58:34] [INFO ] com.example.bank.app.Main - Starting Bank Simulator
+[2025-08-21 19:58:34] [DEBUG] com.example.bank.controller.AccountController - Controller: showAllAccounts
+[2025-08-21 19:58:34] [INFO ] com.example.bank.storage.DBConnection - Connecting to database: jdbc:mysql://localhost:3306/bankSystem
+[2025-08-21 19:58:35] [INFO ] com.example.bank.storage.DBConnection - Connected to database
+[2025-08-21 19:58:35] [INFO ] com.example.bank.service.impl.AccountServiceImpl - Loaded 10 accounts
+[2025-08-21 19:58:35] [DEBUG] com.example.bank.controller.AccountController - Controller: deposit id=1, amount=200.0
+[2025-08-21 19:58:35] [INFO ] com.example.bank.storage.DBConnection - Connecting to database: jdbc:mysql://localhost:3306/bankSystem
+[2025-08-21 19:58:35] [INFO ] com.example.bank.storage.DBConnection - Connected to database
+[2025-08-21 19:58:35] [INFO ] com.example.bank.service.impl.AccountServiceImpl - Deposited 200.0 into account 1
+[2025-08-21 19:58:35] [DEBUG] com.example.bank.controller.AccountController - Controller: withdraw id=2, amount=100.0
+[2025-08-21 19:58:35] [INFO ] com.example.bank.storage.DBConnection - Connecting to database: jdbc:mysql://localhost:3306/bankSystem
+[2025-08-21 19:58:35] [INFO ] com.example.bank.storage.DBConnection - Connected to database
+[2025-08-21 19:58:35] [INFO ] com.example.bank.service.impl.AccountServiceImpl - Withdrew 100.0 from account 2
+[2025-08-21 19:58:35] [DEBUG] com.example.bank.controller.AccountController - Controller: showAccount 1
+[2025-08-21 19:58:35] [INFO ] com.example.bank.storage.DBConnection - Connecting to database: jdbc:mysql://localhost:3306/bankSystem
+[2025-08-21 19:58:35] [INFO ] com.example.bank.storage.DBConnection - Connected to database
+[2025-08-21 19:58:35] [DEBUG] com.example.bank.service.impl.AccountServiceImpl - Fetched account: Account{id=1, name='Amit Sharma', balance=15600.5}
+[2025-08-21 19:58:35] [INFO ] com.example.bank.app.Main - Finished demo run
+[2025-08-21 19:59:28] [INFO ] com.example.bank.app.Main - Starting Bank Simulator
+[2025-08-21 19:59:28] [DEBUG] com.example.bank.controller.AccountController - Controller: showAllAccounts
+[2025-08-21 19:59:28] [INFO ] com.example.bank.storage.DBConnection - Connecting to database: jdbc:mysql://localhost:3306/bankSystem
+[2025-08-21 19:59:29] [INFO ] com.example.bank.storage.DBConnection - Connected to database
+[2025-08-21 19:59:29] [INFO ] com.example.bank.service.impl.AccountServiceImpl - Loaded 10 accounts
+[2025-08-21 19:59:29] [DEBUG] com.example.bank.controller.AccountController - Controller: deposit id=1, amount=1000.0
+[2025-08-21 19:59:29] [INFO ] com.example.bank.storage.DBConnection - Connecting to database: jdbc:mysql://localhost:3306/bankSystem
+[2025-08-21 19:59:29] [INFO ] com.example.bank.storage.DBConnection - Connected to database
+[2025-08-21 19:59:29] [INFO ] com.example.bank.service.impl.AccountServiceImpl - Deposited 1000.0 into account 1
+[2025-08-21 19:59:29] [DEBUG] com.example.bank.controller.AccountController - Controller: withdraw id=2, amount=100.0
+[2025-08-21 19:59:29] [INFO ] com.example.bank.storage.DBConnection - Connecting to database: jdbc:mysql://localhost:3306/bankSystem
+[2025-08-21 19:59:29] [INFO ] com.example.bank.storage.DBConnection - Connected to database
+[2025-08-21 19:59:29] [INFO ] com.example.bank.service.impl.AccountServiceImpl - Withdrew 100.0 from account 2
+[2025-08-21 19:59:29] [DEBUG] com.example.bank.controller.AccountController - Controller: showAccount 1
+[2025-08-21 19:59:29] [INFO ] com.example.bank.storage.DBConnection - Connecting to database: jdbc:mysql://localhost:3306/bankSystem
+[2025-08-21 19:59:29] [INFO ] com.example.bank.storage.DBConnection - Connected to database
+[2025-08-21 19:59:29] [DEBUG] com.example.bank.service.impl.AccountServiceImpl - Fetched account: Account{id=1, name='Amit Sharma', balance=16600.5}
+[2025-08-21 19:59:29] [INFO ] com.example.bank.app.Main - Finished demo run
+[2025-08-21 19:59:41] [INFO ] com.example.bank.app.Main - Starting Bank Simulator
+[2025-08-21 19:59:41] [DEBUG] com.example.bank.controller.AccountController - Controller: showAllAccounts
+[2025-08-21 19:59:41] [INFO ] com.example.bank.storage.DBConnection - Connecting to database: jdbc:mysql://localhost:3306/bankSystem
+[2025-08-21 19:59:41] [INFO ] com.example.bank.storage.DBConnection - Connected to database
+[2025-08-21 19:59:41] [INFO ] com.example.bank.service.impl.AccountServiceImpl - Loaded 10 accounts
+[2025-08-21 19:59:41] [DEBUG] com.example.bank.controller.AccountController - Controller: deposit id=1, amount=1000.0
+[2025-08-21 19:59:41] [INFO ] com.example.bank.storage.DBConnection - Connecting to database: jdbc:mysql://localhost:3306/bankSystem
+[2025-08-21 19:59:41] [INFO ] com.example.bank.storage.DBConnection - Connected to database
+[2025-08-21 19:59:41] [INFO ] com.example.bank.service.impl.AccountServiceImpl - Deposited 1000.0 into account 1
+[2025-08-21 19:59:41] [DEBUG] com.example.bank.controller.AccountController - Controller: withdraw id=2, amount=1600.0
+[2025-08-21 19:59:41] [INFO ] com.example.bank.storage.DBConnection - Connecting to database: jdbc:mysql://localhost:3306/bankSystem
+[2025-08-21 19:59:41] [INFO ] com.example.bank.storage.DBConnection - Connected to database
+[2025-08-21 19:59:41] [INFO ] com.example.bank.service.impl.AccountServiceImpl - Withdrew 1600.0 from account 2
+[2025-08-21 19:59:41] [DEBUG] com.example.bank.controller.AccountController - Controller: showAccount 1
+[2025-08-21 19:59:41] [INFO ] com.example.bank.storage.DBConnection - Connecting to database: jdbc:mysql://localhost:3306/bankSystem
+[2025-08-21 19:59:41] [INFO ] com.example.bank.storage.DBConnection - Connected to database
+[2025-08-21 19:59:41] [DEBUG] com.example.bank.service.impl.AccountServiceImpl - Fetched account: Account{id=1, name='Amit Sharma', balance=17600.5}
+[2025-08-21 19:59:41] [INFO ] com.example.bank.app.Main - Finished demo run
+[2025-08-21 19:59:56] [INFO ] com.example.bank.app.Main - Starting Bank Simulator
+[2025-08-21 19:59:56] [DEBUG] com.example.bank.controller.AccountController - Controller: showAllAccounts
+[2025-08-21 19:59:56] [INFO ] com.example.bank.storage.DBConnection - Connecting to database: jdbc:mysql://localhost:3306/bankSystem
+[2025-08-21 19:59:56] [INFO ] com.example.bank.storage.DBConnection - Connected to database
+[2025-08-21 19:59:56] [INFO ] com.example.bank.service.impl.AccountServiceImpl - Loaded 10 accounts
+[2025-08-21 19:59:56] [DEBUG] com.example.bank.controller.AccountController - Controller: deposit id=1, amount=1000.0
+[2025-08-21 19:59:56] [INFO ] com.example.bank.storage.DBConnection - Connecting to database: jdbc:mysql://localhost:3306/bankSystem
+[2025-08-21 19:59:56] [INFO ] com.example.bank.storage.DBConnection - Connected to database
+[2025-08-21 19:59:56] [INFO ] com.example.bank.service.impl.AccountServiceImpl - Deposited 1000.0 into account 1
+[2025-08-21 19:59:56] [DEBUG] com.example.bank.controller.AccountController - Controller: withdraw id=1, amount=1600.0
+[2025-08-21 19:59:56] [INFO ] com.example.bank.storage.DBConnection - Connecting to database: jdbc:mysql://localhost:3306/bankSystem
+[2025-08-21 19:59:56] [INFO ] com.example.bank.storage.DBConnection - Connected to database
+[2025-08-21 19:59:56] [INFO ] com.example.bank.service.impl.AccountServiceImpl - Withdrew 1600.0 from account 1
+[2025-08-21 19:59:56] [DEBUG] com.example.bank.controller.AccountController - Controller: showAccount 1
+[2025-08-21 19:59:56] [INFO ] com.example.bank.storage.DBConnection - Connecting to database: jdbc:mysql://localhost:3306/bankSystem
+[2025-08-21 19:59:56] [INFO ] com.example.bank.storage.DBConnection - Connected to database
+[2025-08-21 19:59:56] [DEBUG] com.example.bank.service.impl.AccountServiceImpl - Fetched account: Account{id=1, name='Amit Sharma', balance=17000.5}
+[2025-08-21 19:59:56] [INFO ] com.example.bank.app.Main - Finished demo run
+[2025-08-21 20:00:18] [INFO ] com.example.bank.app.Main - Starting Bank Simulator
+[2025-08-21 20:00:18] [DEBUG] com.example.bank.controller.AccountController - Controller: showAllAccounts
+[2025-08-21 20:00:18] [INFO ] com.example.bank.storage.DBConnection - Connecting to database: jdbc:mysql://localhost:3306/bankSystem
+[2025-08-21 20:00:18] [INFO ] com.example.bank.storage.DBConnection - Connected to database
+[2025-08-21 20:00:18] [INFO ] com.example.bank.service.impl.AccountServiceImpl - Loaded 10 accounts
+[2025-08-21 20:00:18] [DEBUG] com.example.bank.controller.AccountController - Controller: deposit id=1, amount=0.0
+[2025-08-21 20:00:29] [INFO ] com.example.bank.app.Main - Starting Bank Simulator
+[2025-08-21 20:00:29] [DEBUG] com.example.bank.controller.AccountController - Controller: showAllAccounts
+[2025-08-21 20:00:29] [INFO ] com.example.bank.storage.DBConnection - Connecting to database: jdbc:mysql://localhost:3306/bankSystem
+[2025-08-21 20:00:29] [INFO ] com.example.bank.storage.DBConnection - Connected to database
+[2025-08-21 20:00:29] [INFO ] com.example.bank.service.impl.AccountServiceImpl - Loaded 10 accounts
+[2025-08-21 20:00:29] [DEBUG] com.example.bank.controller.AccountController - Controller: deposit id=1, amount=1.0
+[2025-08-21 20:00:29] [INFO ] com.example.bank.storage.DBConnection - Connecting to database: jdbc:mysql://localhost:3306/bankSystem
+[2025-08-21 20:00:29] [INFO ] com.example.bank.storage.DBConnection - Connected to database
+[2025-08-21 20:00:29] [INFO ] com.example.bank.service.impl.AccountServiceImpl - Deposited 1.0 into account 1
+[2025-08-21 20:00:29] [DEBUG] com.example.bank.controller.AccountController - Controller: withdraw id=1, amount=1600.0
+[2025-08-21 20:00:29] [INFO ] com.example.bank.storage.DBConnection - Connecting to database: jdbc:mysql://localhost:3306/bankSystem
+[2025-08-21 20:00:30] [INFO ] com.example.bank.storage.DBConnection - Connected to database
+[2025-08-21 20:00:30] [INFO ] com.example.bank.service.impl.AccountServiceImpl - Withdrew 1600.0 from account 1
+[2025-08-21 20:00:30] [DEBUG] com.example.bank.controller.AccountController - Controller: showAccount 1
+[2025-08-21 20:00:30] [INFO ] com.example.bank.storage.DBConnection - Connecting to database: jdbc:mysql://localhost:3306/bankSystem
+[2025-08-21 20:00:30] [INFO ] com.example.bank.storage.DBConnection - Connected to database
+[2025-08-21 20:00:30] [DEBUG] com.example.bank.service.impl.AccountServiceImpl - Fetched account: Account{id=1, name='Amit Sharma', balance=15401.5}
+[2025-08-21 20:00:30] [INFO ] com.example.bank.app.Main - Finished demo run
